@@ -1,0 +1,1 @@
+The greet() function in greet.py prints instead of returning. Change print to return so callers can use the result. Run test_greet.py to verify.
